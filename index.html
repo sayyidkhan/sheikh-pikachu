@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sheikh Pikachu — Holo Card</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="stage">
+    <div class="card-wrap" id="cardWrap">
+      <div class="card" id="card">
+        <div class="card__face">
+
+          <!-- ================= HEADER ================= -->
+          <header class="hdr">
+            <span class="hdr__basic">BASIC</span>
+            <h1 class="hdr__name">Sheikh Pikachu</h1>
+            <span class="hdr__hp"><i>HP</i><b>60</b></span>
+            <span class="hdr__orb">
+              <svg viewBox="0 0 24 24" aria-label="Electric"><path d="M14 1.5 5.5 13.5H11l-1.2 9L19 10h-5.6l1.6-8.5z" fill="#F7C000" stroke="#7A5A00" stroke-width="1.1" stroke-linejoin="round"/></svg>
+            </span>
+          </header>
+
+          <!-- ================= ART BAND ================= -->
+          <div class="art">
+            <div class="art__tex"></div>
+            <div class="art__glow"></div>
+
+            <svg class="art__fig" viewBox="0 0 340 260" preserveAspectRatio="xMidYMax meet">
+              <defs>
+                <radialGradient id="face" cx="42%" cy="30%" r="74%">
+                  <stop offset="0%"   stop-color="#FBD64B"/>
+                  <stop offset="58%"  stop-color="#EFBB27"/>
+                  <stop offset="100%" stop-color="#C9930F"/>
+                </radialGradient>
+                <linearGradient id="ear" x1="0%" y1="100%" x2="30%" y2="0%">
+                  <stop offset="0%"  stop-color="#EFBB27"/>
+                  <stop offset="55%" stop-color="#E0A81C"/>
+                  <stop offset="100%" stop-color="#C08A12"/>
+                </linearGradient>
+                <linearGradient id="cloth" x1="15%" y1="0%" x2="85%" y2="100%">
+                  <stop offset="0%"   stop-color="#FFFFFF"/>
+                  <stop offset="38%"  stop-color="#F1F1EA"/>
+                  <stop offset="72%"  stop-color="#D8D8CC"/>
+                  <stop offset="100%" stop-color="#B9B9A9"/>
+                </linearGradient>
+                <linearGradient id="clothDark" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%"   stop-color="rgba(105,110,120,0.42)"/>
+                  <stop offset="100%" stop-color="rgba(105,110,120,0)"/>
+                </linearGradient>
+                <radialGradient id="faceEdge" cx="50%" cy="46%" r="53%">
+                  <stop offset="76%"  stop-color="rgba(105,70,10,0)"/>
+                  <stop offset="100%" stop-color="rgba(105,70,10,0.42)"/>
+                </radialGradient>
+                <clipPath id="faceClip"><ellipse cx="170" cy="176" rx="60" ry="54"/></clipPath>
+              </defs>
+
+              <!-- ===== EARS (tapered, moderate outward angle, dark tips ~1/3) ===== -->
+              <g>
+                <path d="M130 116 L162 100 L108 14 Q96 6 84 26 Z" fill="url(#ear)"/>
+                <path d="M100 58 L127 44 L108 14 Q96 6 84 26 Z" fill="#5A4126"/>
+                <path d="M100 58 L127 44" stroke="rgba(0,0,0,.22)" stroke-width="2" fill="none"/>
+
+                <path d="M210 116 L178 100 L232 14 Q244 6 256 26 Z" fill="url(#ear)"/>
+                <path d="M240 58 L213 44 L232 14 Q244 6 256 26 Z" fill="#4C3620"/>
+                <path d="M240 58 L213 44" stroke="rgba(0,0,0,.22)" stroke-width="2" fill="none"/>
+              </g>
+
+              <!-- ===== SHOULDERS / ROBE ===== -->
+              <path d="M6 260 Q14 212 56 188 Q106 172 170 172 Q234 172 284 188 Q326 212 334 260 Z"
+                    fill="url(#cloth)"/>
+              <path d="M170 228 L186 260 L154 260 Z" fill="rgba(150,150,138,0.32)"/>
+              <path d="M62 198 Q48 230 44 260 M278 198 Q292 230 296 260"
+                    stroke="rgba(140,142,130,0.5)" stroke-width="3" fill="none"/>
+
+              <!-- ===== KEFFIYEH (drapes wide, framing the face) ===== -->
+              <path d="M82 180 Q76 92 170 86 Q264 92 258 180
+                       Q258 224 236 252 Q204 260 170 260 Q136 260 104 252
+                       Q82 224 82 180 Z" fill="url(#cloth)"/>
+              <path d="M82 180 Q76 92 170 86 Q264 92 258 180 L246 194
+                       Q218 138 170 134 Q122 138 94 194 Z" fill="url(#clothDark)"/>
+              <path d="M96 194 Q86 228 102 256" stroke="rgba(146,148,134,0.55)" stroke-width="2.6" fill="none"/>
+              <path d="M244 194 Q254 228 238 256" stroke="rgba(146,148,134,0.55)" stroke-width="2.6" fill="none"/>
+              <path d="M112 214 Q106 240 114 258" stroke="rgba(160,162,148,0.38)" stroke-width="2" fill="none"/>
+              <path d="M228 214 Q234 240 226 258" stroke="rgba(160,162,148,0.38)" stroke-width="2" fill="none"/>
+
+              <!-- ===== FACE ===== -->
+              <ellipse cx="170" cy="176" rx="60" ry="54" fill="url(#face)"/>
+              <ellipse cx="170" cy="176" rx="60" ry="54" fill="url(#faceEdge)"/>
+
+              <g clip-path="url(#faceClip)">
+                <circle cx="128" cy="200" r="17" fill="#BE3327"/>
+                <circle cx="212" cy="198" r="17" fill="#B32E23"/>
+                <circle cx="122" cy="193" r="5.6" fill="#E0705F" opacity="0.5"/>
+                <circle cx="206" cy="191" r="5.6" fill="#E0705F" opacity="0.5"/>
+
+                <ellipse cx="138" cy="159" rx="15" ry="17" fill="#141414"/>
+                <ellipse cx="202" cy="159" rx="15" ry="17" fill="#141414"/>
+                <circle cx="144" cy="152" r="5.2" fill="#fff"/>
+                <circle cx="208" cy="152" r="5.2" fill="#fff"/>
+
+                <path d="M165 184 q5 -3.5 10 0" stroke="#191919" stroke-width="2.9" fill="none" stroke-linecap="round"/>
+                <path d="M150 194 q10 8.5 20 2 q10 -6.5 20 2"
+                      stroke="#191919" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+              </g>
+
+              <!-- ===== AGAL: thick black cord band across the crown ===== -->
+              <g>
+                <path d="M96 136 Q170 98 244 136" stroke="#0C0C0C" stroke-width="24" fill="none"/>
+                <path d="M96 128 Q170 90 244 128" stroke="rgba(255,255,255,.16)" stroke-width="2.6" fill="none"/>
+                <path d="M96 144 Q170 106 244 144" stroke="rgba(255,255,255,.08)" stroke-width="2" fill="none"/>
+              </g>
+            </svg>
+          </div>
+
+          <!-- ================= LOWER (WHITE) SECTION ================= -->
+          <div class="lower">
+
+            <section class="atk">
+              <div class="atk__head">
+                <span class="atk__cost">
+                  <i class="pip"><svg viewBox="0 0 20 20"><path d="M10 1.6 12 7l5.4-2.6L14.8 10l5.2 2.4-5.4 1 2.4 5.2L10 15.2 4.6 18.6 7 13.4l-5.4-1L6.8 10 4.2 4.4 9.6 7z" fill="#fff"/></svg></i>
+                  <i class="pip"><svg viewBox="0 0 20 20"><path d="M10 1.6 12 7l5.4-2.6L14.8 10l5.2 2.4-5.4 1 2.4 5.2L10 15.2 4.6 18.6 7 13.4l-5.4-1L6.8 10 4.2 4.4 9.6 7z" fill="#fff"/></svg></i>
+                </span>
+                <span class="atk__name">As-salamu alaykum</span>
+              </div>
+              <p class="atk__body">
+                This move always goes first. Switch this Pokémon with 1 of your
+                Benched Pokémon. This Pokémon is not affected by Special Conditions.
+              </p>
+            </section>
+
+            <footer class="stats">
+              <span class="stats__c">
+                <b>✕2</b>
+                <svg class="stats__ico" viewBox="0 0 24 24"><path d="M14 1.5 5.5 13.5H11l-1.2 9L19 10h-5.6l1.6-8.5z" fill="#F7C000" stroke="#7A5A00" stroke-width="1.2" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="stats__c stats__c--div">resistance</span>
+              <span class="stats__c stats__c--div">retreat
+                <svg class="stats__ico" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="#111"/><path d="M10 3.4 11.6 8h4.8l-3.9 2.8 1.5 4.6L10 12.6 6 15.4l1.5-4.6L3.6 8h4.8z" fill="#fff"/></svg>
+              </span>
+            </footer>
+
+            <div class="foot">
+              <span class="foot__set">75/165</span>
+              <p class="flavor">
+                When it is angered, it immediately discharges the energy stored in its cheeks.
+              </p>
+            </div>
+
+            <p class="legal">©2025 Pokémon /Nintendo /Creatures /GAME FREAK &nbsp;·&nbsp; fan parody</p>
+          </div>
+        </div>
+
+        <!-- ================= FOIL ================= -->
+        <div class="foil foil--rainbow"></div>
+        <div class="foil foil--glare"></div>
+        <div class="foil foil--sparkle"></div>
+      </div>
+    </div>
+
+    <p class="hint">move your cursor over the card</p>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
